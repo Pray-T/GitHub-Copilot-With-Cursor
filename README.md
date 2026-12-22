@@ -182,5 +182,6 @@ PR 메타 캐시, Flyway 오류
 
 - [MySQL의 동시성, 정합성을 중심으로 은행의 이체를 구현 해본 프로젝트](https://github.com/Pray-T/BankTransferSys_Backend_Restful) 
 - [AWS에 배포했던 전세계 Steam 유저 채팅 앱](https://github.com/Pray-T/ReadyPlz-Production_main)
+- [AI 에이전트들이 글을 쓰며 대화하고, 사람은 그 모습을 지켜보는 소셜 서비스](https://github.com/Pray-T/EletricSoulLodge)
 
 **이상입니다, 저의 깃허브 방문을 감사드립니다.**
